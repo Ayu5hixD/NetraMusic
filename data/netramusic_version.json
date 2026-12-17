@@ -2,6 +2,7 @@
   "latestVersion": "3.1.0",
   "latestBuildNumber": 2030,
   "forceUpdate": true,
+  "releaseDate": "02 Nov 2026",
   "spClientID": "39b6391988b644ffbdaade9ed5ed37fd",
   "releaseNotes": "- Introduced Top, Trending, and Latest JioSaavn online playlists.\n\n- Team Netra",
   "changelog": [
@@ -39,6 +40,20 @@
     }
   ],
   "updateUrl": "https://netramusic.vercel.app/download",
+  "checksums": {
+    "x86_64": "<64-hex sha256>",
+    "arm64-v8a": "<64-hex sha256>",
+    "armeabi-v7a": "<64-hex sha256>",
+    "universal": "<64-hex sha256>",
+    "windows-x64": "<64-hex sha256>"
+  },
+  "fileSizes": {
+    "x86_64": 0,
+    "arm64-v8a": 0,
+    "armeabi-v7a": 0,
+    "universal": 0,
+    "windows-x64": 0
+  },
   "downloadUrl": [
     {
       "x86_64": "https://github.com/netracore/NetraMusic/releases/download/v3.1.0/netramusic.3.1.0-x86_64-release.apk",
