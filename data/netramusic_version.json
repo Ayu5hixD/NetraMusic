@@ -41,11 +41,11 @@
   ],
   "updateUrl": "https://netramusic.vercel.app/download",
   "checksums": {
-    "x86_64": "<64-hex sha256>",
-    "arm64-v8a": "<64-hex sha256>",
-    "armeabi-v7a": "<64-hex sha256>",
-    "universal": "<64-hex sha256>",
-    "windows-x64": "<64-hex sha256>"
+    "x86_64": "",
+    "arm64-v8a": "",
+    "armeabi-v7a": "",
+    "universal": "",
+    "windows-x64": ""
   },
   "fileSizes": {
     "x86_64": 0,
