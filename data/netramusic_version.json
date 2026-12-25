@@ -2,69 +2,65 @@
   "latestVersion": "3.1.0",
   "latestBuildNumber": 2030,
   "forceUpdate": true,
-  "releaseDate": "02 Nov 2026",
+  "releaseDate": "25 Dec 2026",
   "spClientID": "39b6391988b644ffbdaade9ed5ed37fd",
   "releaseNotes": "Thank you for choosing NetraMusic! Enjoy new features, improvements, and fixes for a better music experience.\n\nTeam Netra"
   "changelog": [
     {
-      "type": "NEW",
-      "text": "Added Watch Party support across Mobile, Android TV, and Desktop with live chat and synchronized playback."
+      "type": "MAJOR",
+      "text": "Redesigned Mobile, Android TV, and Desktop interfaces with new animations, layouts, and smoother navigation."
     },
     {
       "type": "NEW",
-      "text": "Added real-time synced lyrics across all platforms with multiple lyrics providers."
+      "text": "Added Android Auto, home screen widgets, app shortcuts, and Android TV Continue Listening."
     },
     {
       "type": "NEW",
-      "text": "Added stereo balance controls for a more personalized listening experience."
+      "text": "Added crossfade, gapless playback, volume normalization, and enhanced audio effects."
     },
     {
       "type": "NEW",
-      "text": "Added customizable fonts and improved Ringtone Cutter with waveform preview and audio fading."
+      "text": "Added password-protected backups, Party rejoining, song voting, and listening history controls."
     },
     {
       "type": "IMPROVE",
-      "text": "Improved Watch Party synchronization, host switching, and connection stability."
+      "text": "Revamped Netra Wrapped, Live Radio, Home, Search, Voice Search, and synced lyrics."
     },
     {
       "type": "IMPROVE",
-      "text": "Enhanced Android TV and Desktop interfaces with better navigation, layouts, and search performance."
-    },
-    {
-      "type": "IMPROVE",
-      "text": "Improved audio playback, shuffle navigation, repeat controls, and download reliability."
+      "text": "Enhanced Music Party, NetraConnect, downloads, backup recovery, support chat, and app updates."
     },
     {
       "type": "FIX",
-      "text": "Fixed multiple security, privacy, playback, synchronization, and stability issues."
+      "text": "Fixed playback, synchronization, Vault privacy, storage, security, and stability issues across all platforms."
     }
   ],
   "updateUrl": "https://netramusic.vercel.app/download",
   "checksums": {
-    "x86_64": "",
-    "arm64-v8a": "",
-    "armeabi-v7a": "",
-    "universal": "",
-    "windows-x64": ""
+    "x86_64": "0b3ebf4082679645af741f6b0d78bfa393634f3e8776f41f9e9c82b0aa49eae1",
+    "arm64-v8a": "3de926afcb1f17e093f3ac7334a6dc9576c6e7552748c1db9139e4fd2bdb7821",
+    "armeabi-v7a": "78fc8bbc2945eceae9b81adaf4e07c80c4ef6eb31afbaab94c2452e87e275fca",
+    "universal": "f3598822eb92f0e9a8101f6faae556dda91c8dc1d8f5d59c13c7ceb7c3524c64",
+    "windows-x64": "1670c5fc9e027eb33d87523b3f02a8e9b7772c4e33a6e914a8ec1eb46a4215e1"
   },
   "fileSizes": {
-    "x86_64": 0,
-    "arm64-v8a": 0,
-    "armeabi-v7a": 0,
-    "universal": 0,
-    "windows-x64": 0
+    "x86_64": 72744542,
+    "arm64-v8a": 66471379,
+    "armeabi-v7a": 79949061,
+    "universal": 197385056,
+    "windows-x64": 33669544
   },
   "downloadUrl": [
     {
-      "x86_64": "https://github.com/netracore/NetraMusic/releases/download/v3.1.0/netramusic.3.1.0-x86_64-release.apk",
-      "arm64-v8a": "https://github.com/netracore/NetraMusic/releases/download/v3.1.0/netramusic.3.1.0-arm64-v8a-release.apk",
-      "armeabi-v7a": "https://github.com/netracore/NetraMusic/releases/download/v3.1.0/netramusic.3.1.0-armeabi-v7a-release.apk",
-      "universal": "https://github.com/netracore/NetraMusic/releases/download/v3.1.0/netramusic.3.1.0-universal-release.apk"
+      "x86_64": "https://github.com/netracore/NetraMusic/releases/download/v3.2.0/netramusic.3.2.0-x86_64-release.apk",
+      "arm64-v8a": "https://github.com/netracore/NetraMusic/releases/download/v3.2.0/netramusic.3.2.0-arm64-v8a-release.apk",
+      "armeabi-v7a": "https://github.com/netracore/NetraMusic/releases/download/v3.2.0/netramusic.3.2.0-armeabi-v7a-release.apk",
+      "universal": "https://github.com/netracore/NetraMusic/releases/download/v3.2.0/netramusic.3.2.0-universal-release.apk"
     }
   ],
   "desktopDownloadUrl": [
     {
-      "windows-x64": "https://github.com/netracore/NetraMusic/releases/download/v3.1.0/netramusic.3.1.0-win-release.exe"
+      "windows-x64": "https://github.com/netracore/NetraMusic/releases/download/v3.2.0/netramusic.3.2.0-win-release.exe"
     }
   ],
   "lockApp": false,
