@@ -1,10 +1,59 @@
 [
   {
-    "version": "3.1.0 (Latest)",
-    "date": "Nov 02, 2026",
+    "version": "3.2.0 (Latest)",
+    "date": "Dec 25, 2026",
     "icon": "fa-rocket",
     "color": "bg-primary-500",
     "ring": "ring-primary-500/10",
+    "downloadUrl": [
+      {
+        "arm64-v8a": "https://github.com/netracore/NetraMusic/releases/download/v3.2.0/netramusic.3.2.0-arm64-v8a-release.apk",
+        "armeabi-v7a": "https://github.com/netracore/netramusic/releases/download/v3.2.0/netramusic.3.2.0-armeabi-v7a-release.apk",
+        "universal": "https://github.com/netracore/netramusic/releases/download/v3.2.0/netramusic.3.2.0-universal-release.apk"
+      }
+    ],
+    "desktopDownloadUrl": [
+      {
+        "windows-x64": "https://github.com/netracore/netramusic/releases/download/v3.2.0/netramusic.3.2.0-win-release.exe"
+      }
+    ],
+    "changelog": [
+      {
+        "type": "MAJOR",
+        "text": "Redesigned Mobile, Android TV, and Desktop interfaces with new animations, layouts, and smoother navigation."
+      },
+      {
+        "type": "NEW",
+        "text": "Added Android Auto, home screen widgets, app shortcuts, and Android TV Continue Listening."
+      },
+      {
+        "type": "NEW",
+        "text": "Added crossfade, gapless playback, volume normalization, and enhanced audio effects."
+      },
+      {
+        "type": "NEW",
+        "text": "Added password-protected backups, Party rejoining, song voting, and listening history controls."
+      },
+      {
+        "type": "IMPROVE",
+        "text": "Revamped Netra Wrapped, Live Radio, Home, Search, Voice Search, and synced lyrics."
+      },
+      {
+        "type": "IMPROVE",
+        "text": "Enhanced Music Party, NetraConnect, downloads, backup recovery, support chat, and app updates."
+      },
+      {
+        "type": "FIX",
+        "text": "Fixed playback, synchronization, Vault privacy, storage, security, and stability issues across all platforms."
+      }
+    ]
+  },
+  {
+    "version": "3.1.0",
+    "date": "Nov 02, 2026",
+    "icon": "fa-flute",
+    "color": "bg-gray-500",
+    "ring": "ring-gray-500/10",
     "downloadUrl": [
       {
         "arm64-v8a": "https://github.com/netracore/NetraMusic/releases/download/v3.1.0/netramusic.3.1.0-arm64-v8a-release.apk",
